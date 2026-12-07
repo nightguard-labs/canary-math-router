@@ -1,0 +1,10 @@
+code    16/20 | hand-written 6/6 | missed math 0 | false alarms 4
+canary  18/20 | hand-written 5/6 | missed math 1 | false alarms 1
+either  15/20 (code OR canary says yes)
+canary avg secs 0.15
+  want True  code True  canary False | if i exercise 5 days a week how many days do i rest
+  want False code True  canary False | call me at 555-0142 when you get this
+  want False code False canary True  | what port does https use, is it 443
+  want False code True  canary False | our meeting moved to 3/14 at 9:30
+  want False code True  canary False | the error says line 12-15 of password.py
+  want False code True  canary False | i got version 2.5-1 installed, is that the newest one

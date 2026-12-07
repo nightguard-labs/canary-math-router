@@ -1,0 +1,10 @@
+1 canary True | alone True 24.2 | calc False | helper True 51.2  invalid syntax (<unknown>, line 1)
+2 canary True | alone False 27.7 | calc True | helper True 6.0  
+3 canary True | alone False 13.2 | calc True | helper True 6.0  
+4 canary True | alone False 225.6 | calc True | helper True 13.8  
+5 canary True | alone True 41.5 | calc True | helper True 35.6  
+6 canary True | alone True 17.2 | calc True | helper True 11.6  
+7 canary True | alone True 58.5 | calc True | helper True 17.0  
+8 canary True | alone True 12.3 | calc True | helper True 5.5  
+9 canary True | alone False 23.3 | calc True | helper True 19.5  
+10 canary True | alone True 5.8 | calc True | helper True 7.9  

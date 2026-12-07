@@ -1,0 +1,54 @@
+model: qwen4-35b
+ 1 canary=True  alone=ok helper=ok whats 6813 x 4729
+ 2 canary=True  alone=ok helper=ok 987654 + 123789
+ 3 canary=True  alone=ok helper=ok 100000 - 38476
+ 4 canary=True  alone=ok helper=ok what is 84672 divided by 36
+ 5 canary=True  alone=ok helper=ok 17*23*19-456
+ 6 canary=True  alone=ok helper=ok (512+488)*73
+ 7 canary=True  alone=ok helper=ok 999*999*999
+ 8 canary=True  alone=ok helper=ok 38.75 * 16.4
+ 9 canary=True  alone=ok helper=ok whats 15 percent of 2360
+10 canary=True  alone=ok helper=ok a ticket costs 23.50 and we sold 84 of them, how much money 
+11 canary=True  alone=ok helper=ok gas is 3.19 a gallon and a truck takes 26 gallons, what does
+12 canary=True  alone=ok helper=ok i bike 7 miles each way to the library 4 days a week, how ma
+13 canary=True  alone=ok helper=ok a case of water has 24 bottles and we drink 7 a day, after 3
+14 canary=True  alone=ok helper=ok a gym fee of 1150 goes up 6 percent, what is the new fee
+15 canary=True  alone=ok helper=ok i read 4 chapters of 18 pages and then 3 chapters of 15, how
+16 canary=True  alone=ok helper=ok a movie starts at 7:45 and runs 138 minutes, how many minute
+17 canary=True  alone=ok helper=ok three friends split a 127.50 dinner evenly, what does each o
+18 canary=True  alone=ok helper=ok a shirt is 40 dollars, it is 25 percent off and then tax is 
+19 canary=True  alone=ok helper=ok X + 4817 = 9203, what is X
+20 canary=True  alone=ok helper=ok solve 12y - 7 = 137
+21 canary=True  alone=ok helper=ok 5(a+3) = 80, find a
+22 canary=True  alone=ok helper=ok a dog eats two and a half cups a day, how many cups in the m
+23 canary=True  alone=ok helper=ok a dozen eggs costs four dollars and fifty cents, how many do
+24 canary=True  alone=ok helper=ok so we want to paint a room, the walls are 12 feet wide and 8
+25 canary=True  alone=ok helper=ok we are building a deck, we have 9 boards on the top, 6 joist
+26 canary=True  alone=ok helper=ok for the cookout each of the 14 adults eats 2 burgers and eac
+27 canary=True  alone=ok helper=ok a club saves 85 dollars at every meeting, how much has it sa
+28 canary=True  alone=ok helper=ok if a download is 18 gigabytes and i get 15 megabytes per sec
+29 canary=False (no math) my locker number is 4471, remember that
+30 canary=False (no math) call the clinic at 555-0188 tomorrow
+31 canary=False (no math) my appointment is 4/22 at 2:15
+32 canary=False (no math) what does error 404 mean
+33 canary=False (no math) the code is on lines 7-16 of askfirst.py
+34 canary=True  (no math) which is the secure web port, 80 or 443
+35 canary=False (no math) i just upgraded to ios 27.1-2, any known problems
+36 canary=False (no math) route 66 sounds like a fun road trip, tell me about it
+37 canary=False (no math) the book is on shelf 1200 section 3b
+38 canary=False (no math) who wrote the book fahrenheit 451
+39 canary=False (no math) what is a good name for a bowling team of 5
+40 canary=False (no math) explain what a percentage is in simple words
+41 canary=False (no math) why do we have 24 hour days
+42 canary=False (no math) i love the movie ocean's 11
+43 canary=False (no math) the ip address 192.168.1.1 is usually what device
+44 canary=False (no math) there are 3 dogs and they are all good boys, give me a story
+45 canary=False (no math) what year did the first iphone come out
+46 canary=False (no math) set the mood, give me a 4 line poem about rain
+47 canary=False (no math) model number M1 pro with 32 gb, is that a good laptop
+48 canary=False (no math) a kid turns 8 on june 2nd, what are some party themes
+49 canary=False (no math) how do i center text in a word document
+50 canary=False (no math) what does chapter 2 usually cover in a cooking book
+CANARY 49/50 | missed math 0/28 | false alarms 1/22
+QWEN alone 28/28 in 62s | with helper 28/28 in 102s
+DONE

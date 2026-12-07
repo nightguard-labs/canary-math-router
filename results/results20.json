@@ -1,0 +1,162 @@
+[
+ {
+  "q": "7+27",
+  "want": true,
+  "who": "hand",
+  "code": true,
+  "canary": true,
+  "canary_secs": 0.21
+ },
+ {
+  "q": "if i exercise 5 days a week how many days do i rest",
+  "want": true,
+  "who": "hand",
+  "code": true,
+  "canary": false,
+  "canary_secs": 0.14
+ },
+ {
+  "q": "if a store is 50 miles away and i dive at 30 miles per hour how long does it take me",
+  "want": true,
+  "who": "hand",
+  "code": true,
+  "canary": true,
+  "canary_secs": 0.15
+ },
+ {
+  "q": "ln the 13 of july mark was born and he had 4 toes insted of 5",
+  "want": false,
+  "who": "hand",
+  "code": false,
+  "canary": false,
+  "canary_secs": 0.15
+ },
+ {
+  "q": "a man and his 3 frends built a shed on the 18th of november, what day did they build the shed",
+  "want": false,
+  "who": "hand",
+  "code": false,
+  "canary": false,
+  "canary_secs": 0.15
+ },
+ {
+  "q": "7*9(5+3)+X= 20",
+  "want": true,
+  "who": "hand",
+  "code": true,
+  "canary": true,
+  "canary_secs": 0.14
+ },
+ {
+  "q": "whats 4837 x 293",
+  "want": true,
+  "who": "ai",
+  "code": true,
+  "canary": true,
+  "canary_secs": 0.14
+ },
+ {
+  "q": "a pen and a notebook cost $3.40 and the notebook is $3 more than the pen, how much is the pen",
+  "want": true,
+  "who": "ai",
+  "code": true,
+  "canary": true,
+  "canary_secs": 0.15
+ },
+ {
+  "q": "i practice 3 hours a day 4 days a week, how many hours is that in 6 weeks",
+  "want": true,
+  "who": "ai",
+  "code": true,
+  "canary": true,
+  "canary_secs": 0.15
+ },
+ {
+  "q": "split a 86 dollar bill between three people with a twenty percent tip",
+  "want": true,
+  "who": "ai",
+  "code": true,
+  "canary": true,
+  "canary_secs": 0.14
+ },
+ {
+  "q": "my room number is 214, where do you think that is",
+  "want": false,
+  "who": "ai",
+  "code": false,
+  "canary": false,
+  "canary_secs": 0.14
+ },
+ {
+  "q": "call me at 555-0142 when you get this",
+  "want": false,
+  "who": "ai",
+  "code": true,
+  "canary": false,
+  "canary_secs": 0.14
+ },
+ {
+  "q": "what port does https use, is it 443",
+  "want": false,
+  "who": "ai",
+  "code": false,
+  "canary": true,
+  "canary_secs": 0.15
+ },
+ {
+  "q": "our meeting moved to 3/14 at 9:30",
+  "want": false,
+  "who": "ai",
+  "code": true,
+  "canary": false,
+  "canary_secs": 0.15
+ },
+ {
+  "q": "can you explain what multiplication is to a kid",
+  "want": false,
+  "who": "ai",
+  "code": false,
+  "canary": false,
+  "canary_secs": 0.15
+ },
+ {
+  "q": "my favorite number is 12, what should i name a goldfish",
+  "want": false,
+  "who": "ai",
+  "code": false,
+  "canary": false,
+  "canary_secs": 0.15
+ },
+ {
+  "q": "the error says line 12-15 of password.py",
+  "want": false,
+  "who": "ai",
+  "code": true,
+  "canary": false,
+  "canary_secs": 0.15
+ },
+ {
+  "q": "tell me a story about three little pigs",
+  "want": false,
+  "who": "ai",
+  "code": false,
+  "canary": false,
+  "canary_secs": 0.14
+ },
+ {
+  "q": "i got version 2.5-1 installed, is that the newest one",
+  "want": false,
+  "who": "ai",
+  "code": true,
+  "canary": false,
+  "canary_secs": 0.14
+ },
+ {
+  "q": "good morning, how are you",
+  "want": false,
+  "who": "ai",
+  "code": false,
+  "canary": false,
+  "canary_secs": 0.14
+ }
+]
